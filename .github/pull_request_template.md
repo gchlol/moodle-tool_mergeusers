@@ -1,14 +1,19 @@
-## Description:
-<!-- Describe your changes in detail / numbered list of distinct changes for reference -->
+## Description
+
+**Jira:** https://gchlol.atlassian.net/browse/GS-
+
+<!-- Briefly summarise what changed and why, with a numbered list of the distinct changes for reference. Keep it short: the detail belongs in the code and the Jira item. -->
 
 
-## Checklist before requesting a review:
-<!-- Remove non-applicable items e.g. epic sub-issue points -->
-<!-- Add an 'x' inside the brackets to check the item -->
+## Checklist before requesting a review
+
+<!-- Add an 'x' inside the brackets once an item is done or doesn't apply -->
 
 - [ ] I have performed a self review of my code.
+- [ ] This PR targets `MOODLE_DEV_LOL`, or the STABLE branch for a `hotfix` ticket.
 - [ ] My code follows the [Moodle Coding Style](https://moodledev.io/general/development/policies/codingstyle).
-- [ ] Version numbers have been updated.
+- [ ] `version.php` has been bumped where needed (GCH plugins at least once per branch; external plugins only where required).
+- [ ] Any DB schema changes have an upgrade step and an updated `install.xml`.
 - [ ] Code has been commented, particularly in hard-to-understand areas.
-- [ ] Required changes have been made to the documentation (excluding epic sub-issues).
-- [ ] Any new test cases have been created and existing test cases updated (excluding epic sub-issues).
+- [ ] Any required changes have been made to the documentation.
+- [ ] Any new test cases have been created and existing test cases updated.
